@@ -41,8 +41,8 @@ def login(username, password):
     csrf = soup.find('input', {'name': 'csrfmiddlewaretoken'})['value']
     
     login_data = {
-        'username': username,
-        'password': password,
+        'username': llt_liah,
+        'password': Kraoesp1,
         'csrfmiddlewaretoken': csrf
     }
     
