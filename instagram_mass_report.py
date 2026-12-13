@@ -5,8 +5,8 @@ import time
 
 # Configuration
 PROXY_LIST = [
-    'http://proxy1:port',
-    'http://proxy2:port',
+    '118.69.176.114:8080',
+    '109.224.242.38:8080',
     # Add more proxies as needed
 ]
 
@@ -77,15 +77,15 @@ def mass_report_single_account(account_id, num_reports=10, delay=10):
 # Example usage
 if __name__ == "__main__":
     # Dummy account credentials
-    USERNAME = 'your_dummy_username'
-    PASSWORD = 'your_dummy_password'
+    USERNAME = 'llt_liah'
+    PASSWORD = 'Kraoesp1'
     
     # Target account ID for mass reporting
-    TARGET_ACCOUNT_ID = 'target_dummy_account_id'
+    TARGET_ACCOUNT_ID = '66430705639'
     
     # Number of reports to perform
-    NUM_REPORTS = 10  # Adjust as needed
-    DELAY_BETWEEN_REPORTS = 10  # Delay in seconds
+    NUM_REPORTS = 100000  # Adjust as needed
+    DELAY_BETWEEN_REPORTS = 1  # Delay in seconds
     
     # Login
     login(USERNAME, PASSWORD)
